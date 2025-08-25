@@ -1,0 +1,6 @@
+Ejercicio de asincronía y petición
+Obtener un post y luego sus comentarios.
+Enlace para obtener los post : https://jsonplaceholder.typicode.com/posts
+Enlace para obtener los comentarios : https://jsonplaceholder.typicode.com/comments
+
+Es importante explicar en el readme como han realizado el ejercicio creado (Pueden explicar las partes mas importantes).

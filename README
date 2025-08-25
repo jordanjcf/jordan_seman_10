@@ -1,0 +1,28 @@
+# Ejercicio de Asincronía y Petición
+
+## Descripción
+
+Este ejercicio tiene como objetivo realizar peticiones asincrónicas utilizando JavaScript para obtener dos tipos de datos: los posts y sus comentarios asociados desde la API de JSONPlaceholder.
+
+## Flujo del programa
+
+1. **Obtenemos los posts**: Se hace una solicitud `GET` a la URL `https://jsonplaceholder.typicode.com/posts`.
+2. **Obtenemos los comentarios**: Se hace otra solicitud `GET` a la URL `https://jsonplaceholder.typicode.com/comments`.
+3. **Procesamos los datos**: Una vez obtenidos ambos datos, los asociamos utilizando el `postId` de los comentarios con el `id` de los posts.
+4. **Mostramos los resultados**: Los posts se muestran en consola junto con sus comentarios correspondientes.
+
+## Explicación del Código
+
+1. **Funciones asincrónicas**: Utilizamos `async/await` para gestionar la asincronía, asegurándonos de que las solicitudes HTTP no bloqueen el hilo principal del programa.
+2. **Manejo de errores**: Con `try-catch` aseguramos que cualquier problema durante la obtención de datos sea manejado correctamente.
+3. **Filtrado de comentarios**: Usamos `Array.prototype.filter()` para asociar cada post con los comentarios que le corresponden.
+
+## Cómo ejecutar
+
+1. Copia el código JavaScript proporcionado en un archivo `.js`.
+2. Ejecútalo en el navegador o en un entorno de Node.js.
+3. Abre la consola para ver los resultados de los posts y sus comentarios.
+
+## Notas
+
+- Este ejercicio está basado en la API pública de JSONPlaceholder, que proporciona datos de ejemplo para pruebas y desarrollo.
